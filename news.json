@@ -1,0 +1,276 @@
+{
+ "updated": 1797702627,
+ "errors": [],
+ "items": [
+  {
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797657213,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "u": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "s": "ECB",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797602400,
+   "cat": "rates",
+   "score": 5
+  },
+  {
+   "t": "ECB wage tracker at 2.7% in 2027",
+   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "s": "ECB",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797584400,
+   "cat": "rates",
+   "score": 5
+  },
+  {
+   "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797581532,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797521648,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "u": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "s": "ECB",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797516000,
+   "cat": "rates",
+   "score": 5
+  },
+  {
+   "t": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "u": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797514988,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "ECB verhoogt opnieuw de rente, inflatie nog altijd niet onder controle",
+   "u": "https://nos.nl/l/2644353",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1797513551,
+   "cat": "rates",
+   "score": 5
+  },
+  {
+   "t": "Monetary policy decisions",
+   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "s": "ECB",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1797513300,
+   "cat": "rates",
+   "score": 5
+  },
+  {
+   "t": "EU-boete van 1,9 miljard euro voor TikTok vanwege verslavende app, grootste bedrag ooit",
+   "u": "https://nos.nl/l/2644330",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1797505230,
+   "cat": "currency",
+   "score": 3
+  },
+  {
+   "t": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+   "u": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi/4164715",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797698335,
+   "cat": "economy",
+   "score": 3
+  },
+  {
+   "t": "Karadeniz'de üç gemiye İHA saldırısı: Romanya Rusya'yı suçladı, Türk kaptan kayıp",
+   "u": "https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797697131,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "İsrail ordusu, Batı Şeria'ya başlattığı saldırının bir bölgeye odaklanarak sınırlandırıldığını öne sürdü",
+   "u": "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriaya-baslattigi-saldirinin-bir-bolgeye-odaklanarak-sinirlandirildigini-one-surdu/4164684",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797693692,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Lübnan'daki Emel Hareketi: BMGK'nın UNIFIL kararı İsrail'in işgalini pekiştiriyor",
+   "u": "https://www.aa.com.tr/tr/dunya/lubnandaki-emel-hareketi-bmgknin-unifil-karari-israilin-isgalini-pekistiriyor/4164597",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797682955,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Maduro operasyonundan 400 bin dolar kazanan ABD askeri suçlu bulundu",
+   "u": "https://www.dw.com/tr/maduro-operasyonundan-400-bin-dolar-kazanan-abd-askeri-suçlu-bulundu/a-80265680?maca=tur-rss-tur-all-1495-rdf",
+   "s": "DW Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797670680,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
+   "u": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797669900,
+   "cat": "economy",
+   "score": 3
+  },
+  {
+   "t": "Almanya'nın eski Başbakanı Schröder'e Rusya yaptırımı gelir mi?",
+   "u": "https://www.dw.com/tr/almanya-nın-eski-başbakanı-schröder-e-rusya-yaptırımı-gelir-mi/a-80261062?maca=tur-rss-tur-all-1495-rdf",
+   "s": "DW Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797667020,
+   "cat": "economy",
+   "score": 3
+  },
+  {
+   "t": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
+   "u": "https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797638605,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
+   "u": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797618900,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "TCMB: Para Politikası Kurulu, 2027 yılında 8 toplantı yapacak",
+   "u": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797614890,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "Altının günü düşüşle kapattı",
+   "u": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797601800,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Gram altın güne düşüşle başladı",
+   "u": "https://www.trthaber.com/haber/ekonomi/gram-altin-gune-dususle-basladi-967035.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797576060,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Nükleer enerjide mevzuata aykırı fiillere ilişkin para cezaları yeniden belirlendi",
+   "u": "https://www.trthaber.com/haber/ekonomi/nukleer-enerjide-mevzuata-aykiri-fiillere-iliskin-para-cezalari-yeniden-belirlendi-967031.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797574080,
+   "cat": "conflict",
+   "score": 3
+  },
+  {
+   "t": "Altın fiyatlarında son durum",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-966969.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797515460,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
+   "u": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1443-milyar-dolar-oldu-966955.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797507960,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "TCMB Para Politikası Kurulu Toplantı Özeti yayımlandı",
+   "u": "https://www.trthaber.com/haber/ekonomi/tcmb-para-politikasi-kurulu-toplanti-ozeti-yayimlandi-966954.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797507360,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "Altın fiyatlarında son durum: İşte fiyatlar...",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-iste-fiyatlar-966885.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1797488640,
+   "cat": "gold",
+   "score": 5
+  }
+ ]
+}
