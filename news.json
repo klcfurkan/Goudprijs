@@ -1,0 +1,216 @@
+{
+ "updated": 1798318955,
+ "errors": [],
+ "items": [
+  {
+   "t": "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
+   "u": "https://nos.nl/l/2645444",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1798317792,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1798303688,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1798290314,
+   "cat": "conflict",
+   "score": 3
+  },
+  {
+   "t": "Rusland valt Kyiv aan met raketten kort na aflopen kerstbestand: dode en 13 gewonden",
+   "u": "https://nos.nl/l/2645367",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1798256247,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
+   "u": "https://nos.nl/l/2645363",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1798235845,
+   "cat": "conflict",
+   "score": 3
+  },
+  {
+   "t": "Nieuw front in oorlog Sudan: RSF valt aan vanuit buurland Ethiopië",
+   "u": "https://nos.nl/l/2645349",
+   "s": "NOS",
+   "lang": "nl",
+   "g": "intl",
+   "ts": 1798219466,
+   "cat": "conflict",
+   "score": 3
+  },
+  {
+   "t": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "s": "BBC",
+   "lang": "en",
+   "g": "intl",
+   "ts": 1798142036,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "İsrail ordusu Lübnan'da üst düzey Hizbullah mensubunu hava saldırısıyla hedef aldığını öne sürdü",
+   "u": "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798315370,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Eisenkot, Trump'la Suriye’den çekilmeyi ele almadıklarını savunarak işgalin süreceği mesajını verdi",
+   "u": "https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798306375,
+   "cat": "conflict",
+   "score": 3
+  },
+  {
+   "t": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+   "u": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798298431,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Finlandiya, şüpheli füzenin düşürülmesinden günler sonra Rusya'yı yeni bir hava sahası ihlaliyle suçladı",
+   "u": "https://www.bbc.com/turkce/articles/c60qq0994qzvo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798293817,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Trump tehdit etmişti: Küba açıklarında ABD savaş gemisi",
+   "u": "https://www.dw.com/tr/trump-tehdit-etmişti-küba-açıklarında-abd-savaş-gemisi/a-80297851?maca=tur-rss-tur-all-1495-rdf",
+   "s": "DW Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798285920,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı",
+   "u": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&at_campaign=rss",
+   "s": "BBC Türkçe",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798281042,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
+   "u": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798273129,
+   "cat": "rates",
+   "score": 4
+  },
+  {
+   "t": "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
+   "u": "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536",
+   "s": "AA",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798272414,
+   "cat": "rates",
+   "score": 3
+  },
+  {
+   "t": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+   "u": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798235400,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Altın günü düşüşle kapattı",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798206540,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Altın güne artışla başladı",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798180560,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "Altın günü nasıl kapattı? İşte fiyatlar...",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798125900,
+   "cat": "gold",
+   "score": 5
+  },
+  {
+   "t": "ABD'nin savaş gemileri Türk tersanelerinde inşa edilebilir",
+   "u": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798102800,
+   "cat": "conflict",
+   "score": 4
+  },
+  {
+   "t": "Altın güne yükselişle başladı",
+   "u": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html",
+   "s": "TRT Haber",
+   "lang": "tr",
+   "g": "tr",
+   "ts": 1798093620,
+   "cat": "gold",
+   "score": 5
+  }
+ ]
+}
